@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inquiry · Holloway &amp; Vale Architecture</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="index.html" class="nav-monogram" aria-label="Holloway &amp; Vale, home">
+      <svg viewBox="0 0 64 36" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <text x="0" y="26" font-family="Fraunces, Georgia, serif" font-size="28" font-weight="350" fill="currentColor">H</text>
+        <text x="22" y="26" font-family="Fraunces, Georgia, serif" font-size="22" font-weight="350" fill="currentColor" font-style="italic">&amp;</text>
+        <text x="40" y="26" font-family="Fraunces, Georgia, serif" font-size="28" font-weight="350" fill="currentColor">V</text>
+        <rect x="60" y="22" width="3" height="3" fill="#A8845C"/>
+      </svg>
+      <span class="wordmark">Holloway <em style="font-style:italic;color:var(--brass);">&amp;</em> Vale</span>
+      <span class="monogram-short">H<em style="font-style:italic;color:var(--brass);">&amp;</em>V</span>
+    </a>
+    <div class="nav-links">
+      <a href="work.html">Work</a>
+      <a href="studio.html">Studio</a>
+      <a href="process.html">Process</a>
+      <a href="journal.html">Journal</a>
+    </div>
+    <a href="inquiry.html" class="nav-cta btn-magnetic active">Begin an Inquiry</a>
+    <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </nav>
+
+  <div class="mobile-drawer">
+    <div class="mobile-drawer-links">
+      <a href="work.html">Work</a>
+      <a href="studio.html">Studio</a>
+      <a href="process.html">Process</a>
+      <a href="journal.html">Journal</a>
+      <a href="inquiry.html">Inquiry</a>
+    </div>
+    <div class="mobile-drawer-footer">
+      <div><strong>Charleston Studio</strong><br>78 Tradd Street<br>Charleston, SC 29401</div>
+      <div><strong>Aspen Studio</strong><br>414 East Hyman Avenue<br>Aspen, CO 81611</div>
+    </div>
+  </div>
+
+  <!-- ============ INTRO ============ -->
+  <section class="inquiry-intro">
+    <div class="container">
+      <div>
+        <div class="eyebrow" style="margin-bottom:1.5rem;">— An Inquiry</div>
+        <h1 style="font-weight:300;line-height:0.96;">Three<br>doors to a<br><em style="font-style:italic;color:var(--oxblood-deep);">conversation</em>.</h1>
+      </div>
+      <p>If you already know what you have, you are welcome to write to us directly. If you are still working out the shape of the project — its likely budget, its likely timeline, its likely sensibility — the two tools below are how we begin most conversations.</p>
+    </div>
+  </section>
+
+  <section style="padding-bottom: 6rem;">
+    <div class="container">
+
+      <!-- TABS -->
+      <div class="tool-tabs">
+        <button class="tool-tab active" data-tab="estimator"><span class="tab-num">01</span> Project Estimator</button>
+        <button class="tool-tab" data-tab="quiz"><span class="tab-num">02</span> Sensibility Study</button>
+        <button class="tool-tab" data-tab="contact"><span class="tab-num">03</span> Direct Inquiry</button>
+      </div>
+
+      <!-- ============ ESTIMATOR PANEL ============ -->
+      <div id="estimator" class="tool-panel active">
+        <div class="estimator">
+
+          <div class="est-progress" data-step="1">
+            <div class="step active"><span class="n">01.</span> Typology</div>
+            <div class="step"><span class="n">02.</span> Scope</div>
+            <div class="step"><span class="n">03.</span> Location</div>
+            <div class="step"><span class="n">04.</span> Scale</div>
+            <div class="step"><span class="n">05.</span> Finish</div>
+          </div>
+
+          <!-- Step 1: Typology -->
+          <div class="est-step active" data-key="typology">
+            <div class="est-q">What kind of project<br>do you have in mind?</div>
+            <div class="est-sub">If your project does not quite fit any of these categories, choose the one nearest in spirit. We will refine it together.</div>
+            <div class="est-options">
+              <button class="est-opt" data-value="residential">
+                <div class="opt-name">Residential Estate</div>
+                <div class="opt-desc">A primary residence, second home, or family compound — single-structure or multi-building.</div>
+              </button>
+              <button class="est-opt" data-value="hospitality">
+                <div class="opt-name">Boutique Hospitality</div>
+                <div class="opt-desc">A small hotel, private club, vineyard, restaurant, or related guest-facing property.</div>
+              </button>
+              <button class="est-opt" data-value="commercial">
+                <div class="opt-name">Commercial</div>
+                <div class="opt-desc">A gallery, flagship retail space, working studio, or office for a small luxury practice.</div>
+              </button>
+              <button class="est-opt" data-value="master_planning">
+                <div class="opt-name">Master Planning</div>
+                <div class="opt-desc">Multi-structure planning across an estate, compound, or small community over time.</div>
+              </button>
+              <button class="est-opt" data-value="adaptive_reuse">
+                <div class="opt-name">Adaptive Reuse</div>
+                <div class="opt-desc">An existing significant building you wish to repurpose — distillery, warehouse, schoolhouse, dependency.</div>
+              </button>
+            </div>
+            <div class="est-nav"><button class="est-back" disabled>← Back</button></div>
+          </div>
+
+          <!-- Step 2: Scope -->
+          <div class="est-step" data-key="scope">
+            <div class="est-q">And what is the <em>nature</em><br>of the work?</div>
+            <div class="est-sub">Are you building, restoring, or working within existing fabric?</div>
+            <div class="est-options">
+              <button class="est-opt" data-value="new_construction">
+                <div class="opt-name">New Construction</div>
+                <div class="opt-desc">A building made from foundation up, on a buildable site.</div>
+              </button>
+              <button class="est-opt" data-value="renovation">
+                <div class="opt-name">Renovation &amp; Addition</div>
+                <div class="opt-desc">Substantial work to an existing structure, including new building beyond the original footprint.</div>
+              </button>
+              <button class="est-opt" data-value="restoration">
+                <div class="opt-name">Restoration</div>
+                <div class="opt-desc">Returning a historically significant structure to its original or intended state.</div>
+              </button>
+              <button class="est-opt" data-value="interior_arch">
+                <div class="opt-name">Interior Architecture</div>
+                <div class="opt-desc">Comprehensive interior work within an existing envelope — millwork, materials, finishes.</div>
+              </button>
+            </div>
+            <div class="est-nav"><button class="est-back">← Back</button></div>
+          </div>
+
+          <!-- Step 3: Location -->
+          <div class="est-step" data-key="location">
+            <div class="est-q">Where will the building<br><em>stand</em>?</div>
+            <div class="est-sub">We work primarily in the Southeast and the Mountain West. International work is taken on selectively, by referral.</div>
+            <div class="est-options">
+              <button class="est-opt" data-value="charleston">
+                <div class="opt-name">Charleston Region</div>
+                <div class="opt-desc">The Lowcountry — peninsula Charleston, surrounding islands, the broader coastal South Carolina.</div>
+              </button>
+              <button class="est-opt" data-value="aspen">
+                <div class="opt-name">Aspen Region</div>
+                <div class="opt-desc">The Roaring Fork Valley — Aspen, Snowmass, Carbondale, Basalt.</div>
+              </button>
+              <button class="est-opt" data-value="coastal_se">
+                <div class="opt-name">Coastal Southeast</div>
+                <div class="opt-desc">Savannah, Beaufort, Sea Island, the broader Carolina and Georgia coast.</div>
+              </button>
+              <button class="est-opt" data-value="mountain_w">
+                <div class="opt-name">Mountain West</div>
+                <div class="opt-desc">Beyond the Roaring Fork — Jackson Hole, Sun Valley, Big Sky, Montana ranchland.</div>
+              </button>
+              <button class="est-opt" data-value="international">
+                <div class="opt-name">International</div>
+                <div class="opt-desc">Selectively. We are currently undertaking work in Tuscany and the Cotswolds.</div>
+              </button>
+            </div>
+            <div class="est-nav"><button class="est-back">← Back</button></div>
+          </div>
+
+          <!-- Step 4: Scale -->
+          <div class="est-step" data-key="scale">
+            <div class="est-q">What is the <em>approximate</em> scale?</div>
+            <div class="est-sub">If you do not yet know, choose the range nearest your expectation. The number will resolve as we work together.</div>
+            <div class="est-options">
+              <button class="est-opt" data-value="under_5k">
+                <div class="opt-name">Under 5,000 sq ft</div>
+                <div class="opt-desc">A small house, pavilion, or focused interior project.</div>
+              </button>
+              <button class="est-opt" data-value="five_to_ten">
+                <div class="opt-name">5,000 – 10,000 sq ft</div>
+                <div class="opt-desc">A full residence of generous proportions; a small boutique commercial property.</div>
+              </button>
+              <button class="est-opt" data-value="ten_to_twenty">
+                <div class="opt-name">10,000 – 20,000 sq ft</div>
+                <div class="opt-desc">A substantial estate residence; a small hotel or hospitality property.</div>
+              </button>
+              <button class="est-opt" data-value="over_20k">
+                <div class="opt-name">Over 20,000 sq ft</div>
+                <div class="opt-desc">A grand single-structure estate or a hospitality property of consequence.</div>
+              </button>
+              <button class="est-opt" data-value="multi">
+                <div class="opt-name">Multi-Structure Estate</div>
+                <div class="opt-desc">A compound — main house, dependencies, guest quarters, outbuildings.</div>
+              </button>
+            </div>
+            <div class="est-nav"><button class="est-back">← Back</button></div>
+          </div>
+
+          <!-- Step 5: Finish -->
+          <div class="est-step" data-key="finish">
+            <div class="est-q">And what <em>level of finish</em><br>are you working toward?</div>
+            <div class="est-sub">This is the single largest variable in a project's eventual cost. Be honest about it with yourself.</div>
+            <div class="est-options">
+              <button class="est-opt" data-value="refined">
+                <div class="opt-name">Refined</div>
+                <div class="opt-desc">Considered material choices, custom millwork in key rooms, careful detailing throughout. The standard floor of our work.</div>
+              </button>
+              <button class="est-opt" data-value="bespoke">
+                <div class="opt-name">Bespoke</div>
+                <div class="opt-desc">Custom millwork throughout, sourced stone, hand-finished plaster, commissioned hardware. Most of our residential commissions.</div>
+              </button>
+              <button class="est-opt" data-value="heirloom">
+                <div class="opt-name">Heirloom</div>
+                <div class="opt-desc">Built to outlast its first family. Every material chosen for its century-long behavior. Every detail drawn at full scale and reviewed in the studio.</div>
+              </button>
+            </div>
+            <div class="est-nav"><button class="est-back">← Back</button></div>
+          </div>
+
+          <!-- Result -->
+          <div class="est-result"></div>
+
+        </div>
+      </div>
+
+      <!-- ============ SENSIBILITY QUIZ PANEL ============ -->
+      <div id="quiz" class="tool-panel">
+        <div class="quiz">
+          <div class="quiz-progress">
+            <span class="counter">01 / 09</span>
+            <div class="bar"><span class="bar-fill" style="position:absolute;left:0;top:0;bottom:0;background:var(--oxblood-deep);width:0%;transition:width 0.5s cubic-bezier(0.16,1,0.3,1);"></span></div>
+          </div>
+
+          <!-- Q1 -->
+          <div class="quiz-step active" data-q="1">
+            <div class="eyebrow" style="margin-bottom:1rem;">— Question 01</div>
+            <h2>Which entry <em>speaks</em> to you?</h2>
+            <div class="quiz-opts">
+              <div class="quiz-opt" data-weights="modernist:2,naturalist:1">
+                <div class="qo-img"><img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=600&q=80" alt=""></div>
+                <div class="qo-cap">A · Stone &amp; quiet</div>
+              </div>
+              <div class="quiz-opt" data-weights="traditionalist:2,heritage:1">
+                <div class="qo-img"><img src="https://images.unsplash.com/photo-1600573472556-e636c2acda88?auto=format&fit=crop&w=600&q=80" alt=""></div>
+                <div class="qo-cap">B · Painted &amp; columned</div>
+              </div>
+              <div class="quiz-opt" data-weights="naturalist:2,modernist:1">
+                <div class="qo-img"><img src="https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=600&q=80" alt=""></div>
+                <div class="qo-cap">C · Plaster &amp; oak</div>
+              </div>
+              <div class="quiz-opt" data-weights="heritage:2,traditionalist:1">
+                <div class="qo-img"><img src="https://images.unsplash.com/photo-1568667256549-094345857637?auto=format&fit=crop&w=600&q=80" alt=""></div>
+                <div class="qo-cap">D · Old door, kept</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Q2 -->
+          <div class="quiz-step" data-q="2">
+            <div class="eyebrow" style="margin-bottom:1rem;">— Question 02</div>
+            <h2>Which <em>material vocabulary</em><br>feels closest to home?</h2>
+            <div class="quiz-opts">
+              <div class="quiz-opt" data-weights="modernist:2,naturalist:1"><div class="qo-img"><img src="https://images.unsplash.com/photo-1604147495798-57beb5d6af73?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">A · Limestone</div></div>
+              <div class="quiz-opt" data-weights="naturalist:3"><div class="qo-img"><img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">B · Oak</div></div>
+              <div class="quiz-opt" data-weights="traditionalist:2,modernist:1"><div class="qo-img"><img src="https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">C · Plaster</div></div>
+              <div class="quiz-opt" data-weights="modernist:2,heritage:1"><div class="qo-img"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">D · Steel &amp; glass</div></div>
+            </div>
+          </div>
+
+          <!-- Q3 -->
+          <div class="quiz-step" data-q="3">
+            <div class="eyebrow" style="margin-bottom:1rem;">— Question 03</div>
+            <h2>Which <em>light</em><br>do you prefer?</h2>
+            <div class="quiz-opts">
+              <div class="quiz-opt" data-weights="modernist:2,naturalist:1"><div class="qo-img"><img src="https://images.unsplash.com/photo-1518883362879-bc5b18aeb0c5?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">A · North-facing studio light</div></div>
+              <div class="quiz-opt" data-weights="traditionalist:2,heritage:1"><div class="qo-img"><img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">B · Golden-hour warm</div></div>
+              <div class="quiz-opt" data-weights="modernist:2,naturalist:1"><div class="qo-img"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">C · Deep shadow</div></div>
+              <div class="quiz-opt" data-weights="heritage:2,traditionalist:1"><div class="qo-img"><img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">D · Overcast even</div></div>
+            </div>
+          </div>
+
+          <!-- Q4 -->
+          <div class="quiz-step" data-q="4">
+            <div class="eyebrow" style="margin-bottom:1rem;">— Question 04</div>
+            <h2>Which <em>interior gesture</em>?</h2>
+            <div class="quiz-opts">
+              <div class="quiz-opt" data-weights="naturalist:3"><div class="qo-img"><img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">A · Exposed timber</div></div>
+              <div class="quiz-opt" data-weights="modernist:3"><div class="qo-img"><img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">B · Seamless plaster</div></div>
+              <div class="quiz-opt" data-weights="traditionalist:3"><div class="qo-img"><img src="https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">C · Paneled millwork</div></div>
+              <div class="quiz-opt" data-weights="modernist:2,naturalist:1"><div class="qo-img"><img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">D · Raw concrete</div></div>
+            </div>
+          </div>
+
+          <!-- Q5 -->
+          <div class="quiz-step" data-q="5">
+            <div class="eyebrow" style="margin-bottom:1rem;">— Question 05</div>
+            <h2>Which <em>view</em><br>do you want to wake to?</h2>
+            <div class="quiz-opts">
+              <div class="quiz-opt" data-weights="naturalist:2,traditionalist:1"><div class="qo-img"><img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">A · Coastal marsh</div></div>
+              <div class="quiz-opt" data-weights="modernist:2,naturalist:1"><div class="qo-img"><img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">B · Mountain ridge</div></div>
+              <div class="quiz-opt" data-weights="traditionalist:2,heritage:1"><div class="qo-img"><img src="https://images.unsplash.com/photo-1597211833712-5e41faa202ea?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">C · Walled garden</div></div>
+              <div class="quiz-opt" data-weights="naturalist:3"><div class="qo-img"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">D · Forest clearing</div></div>
+            </div>
+          </div>
+
+          <!-- Q6 -->
+          <div class="quiz-step" data-q="6">
+            <div class="eyebrow" style="margin-bottom:1rem;">— Question 06</div>
+            <h2>Where would you take<br>your <em>morning coffee</em>?</h2>
+            <div class="quiz-opts">
+              <div class="quiz-opt" data-weights="traditionalist:2,heritage:1"><div class="qo-img"><img src="https://images.unsplash.com/photo-1600573472556-e636c2acda88?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">A · Covered porch</div></div>
+              <div class="quiz-opt" data-weights="modernist:2,naturalist:1"><div class="qo-img"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">B · Stone terrace</div></div>
+              <div class="quiz-opt" data-weights="traditionalist:2,naturalist:1"><div class="qo-img"><img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">C · Interior reading nook</div></div>
+              <div class="quiz-opt" data-weights="modernist:2,traditionalist:1"><div class="qo-img"><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">D · Sunlit kitchen</div></div>
+            </div>
+          </div>
+
+          <!-- Q7 -->
+          <div class="quiz-step" data-q="7">
+            <div class="eyebrow" style="margin-bottom:1rem;">— Question 07</div>
+            <h2>Which <em>palette</em><br>holds you?</h2>
+            <div class="quiz-opts">
+              <div class="quiz-opt" data-weights="modernist:3"><div class="qo-img"><img src="https://images.unsplash.com/photo-1604147495798-57beb5d6af73?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">A · Bone &amp; limestone</div></div>
+              <div class="quiz-opt" data-weights="naturalist:3"><div class="qo-img"><img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">B · Charcoal &amp; oak</div></div>
+              <div class="quiz-opt" data-weights="traditionalist:3"><div class="qo-img"><img src="https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">C · Oxblood &amp; brass</div></div>
+              <div class="quiz-opt" data-weights="naturalist:2,heritage:1"><div class="qo-img"><img src="https://images.unsplash.com/photo-1597211833712-5e41faa202ea?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">D · Sage &amp; plaster</div></div>
+            </div>
+          </div>
+
+          <!-- Q8 -->
+          <div class="quiz-step" data-q="8">
+            <div class="eyebrow" style="margin-bottom:1rem;">— Question 08</div>
+            <h2>Which <em>scale</em>?</h2>
+            <div class="quiz-opts">
+              <div class="quiz-opt" data-weights="modernist:2,naturalist:1"><div class="qo-img"><img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">A · Single intimate dwelling</div></div>
+              <div class="quiz-opt" data-weights="traditionalist:2,heritage:1"><div class="qo-img"><img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">B · Grand estate</div></div>
+              <div class="quiz-opt" data-weights="naturalist:2,traditionalist:1"><div class="qo-img"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">C · Compound of small buildings</div></div>
+              <div class="quiz-opt" data-weights="heritage:3"><div class="qo-img"><img src="https://images.unsplash.com/photo-1601762603339-fd61e28b698a?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">D · Adaptive reuse</div></div>
+            </div>
+          </div>
+
+          <!-- Q9 -->
+          <div class="quiz-step" data-q="9">
+            <div class="eyebrow" style="margin-bottom:1rem;">— Question 09</div>
+            <h2>Which <em>sound</em><br>at home?</h2>
+            <div class="quiz-opts">
+              <div class="quiz-opt" data-weights="modernist:3"><div class="qo-img"><img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">A · Silence</div></div>
+              <div class="quiz-opt" data-weights="traditionalist:2,heritage:1"><div class="qo-img"><img src="https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">B · Crackling fire</div></div>
+              <div class="quiz-opt" data-weights="naturalist:3"><div class="qo-img"><img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">C · Distant water</div></div>
+              <div class="quiz-opt" data-weights="traditionalist:2,modernist:1"><div class="qo-img"><img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=600&q=80" alt=""></div><div class="qo-cap">D · Soft music</div></div>
+            </div>
+          </div>
+
+          <!-- Result -->
+          <div class="quiz-result"></div>
+        </div>
+      </div>
+
+      <!-- ============ CONTACT PANEL ============ -->
+      <div id="contact" class="tool-panel">
+        <div class="contact-grid">
+          <div class="contact-offices">
+            <div class="contact-off">
+              <h4>Charleston Studio</h4>
+              <div class="co-detail">
+                78 Tradd Street<br>
+                Charleston, SC 29401<br>
+                +1 (843) 577 0490<br>
+                <a href="mailto:studio@hollowayvale.com">studio@hollowayvale.com</a><br><br>
+                <span style="text-transform:none;letter-spacing:0;font-family:var(--font-display);font-style:italic;font-size:1rem;color:var(--ink-soft);">Margaret Holloway — Design Principal</span>
+              </div>
+            </div>
+            <div class="contact-off">
+              <h4>Aspen Studio</h4>
+              <div class="co-detail">
+                414 East Hyman Avenue<br>
+                Aspen, CO 81611<br>
+                +1 (970) 925 7720<br>
+                <a href="mailto:aspen@hollowayvale.com">aspen@hollowayvale.com</a><br><br>
+                <span style="text-transform:none;letter-spacing:0;font-family:var(--font-display);font-style:italic;font-size:1rem;color:var(--ink-soft);">Theodore Vale — Managing Principal</span>
+              </div>
+            </div>
+            <div class="contact-off">
+              <h4>Press</h4>
+              <div class="co-detail">
+                <a href="mailto:press@hollowayvale.com">press@hollowayvale.com</a><br>
+                Available by appointment.
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you — we will be in touch shortly.');">
+            <div class="eyebrow" style="margin-bottom:0.5rem;">— A direct inquiry</div>
+            <h2 style="font-weight:300;font-size:clamp(1.75rem,3vw,2.4rem);line-height:1.1;margin-bottom:2rem;">Write to us<br>about your <em style="font-style:italic;color:var(--oxblood-deep);">project</em>.</h2>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="name">Your name</label>
+                <input id="name" type="text" required>
+              </div>
+              <div class="field">
+                <label for="email">Your email</label>
+                <input id="email" type="email" required>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="loc">Project location</label>
+                <input id="loc" type="text" placeholder="City, region, or simply a description of the place">
+              </div>
+              <div class="field">
+                <label for="ref">How did you find us?</label>
+                <input id="ref" type="text" placeholder="Referral, publication, or otherwise">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="message">A few sentences about the project</label>
+              <textarea id="message" rows="6" placeholder="What you have, what you hope to make of it, and the timeline you are working within."></textarea>
+            </div>
+
+            <button class="btn btn--oxblood btn-magnetic" type="submit" style="justify-self:flex-start;margin-top:1rem;">
+              <span>Send the inquiry</span>
+              <span class="arrow">→</span>
+            </button>
+
+            <p style="font-family:var(--font-mono);font-size:0.65rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--stone);margin-top:1rem;">— We respond to every inquiry within five working days.</p>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-col">
+        <div class="footer-mono-mark">
+          <svg viewBox="0 0 64 36" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <text x="0" y="26" font-family="Fraunces, Georgia, serif" font-size="28" font-weight="350" fill="#F2EDE4">H</text>
+            <text x="22" y="26" font-family="Fraunces, Georgia, serif" font-size="22" font-weight="350" fill="#F2EDE4" font-style="italic">&amp;</text>
+            <text x="40" y="26" font-family="Fraunces, Georgia, serif" font-size="28" font-weight="350" fill="#F2EDE4">V</text>
+            <rect x="60" y="22" width="3" height="3" fill="#A8845C"/>
+          </svg>
+          <span class="mark-name">Holloway <em style="font-style:italic;color:var(--brass);">&amp;</em> Vale</span>
+        </div>
+        <div class="footer-tag">Architecture of<br><em style="font-style:italic;color:var(--brass);">consequence</em>.</div>
+        <p>A practice in luxury residential, boutique hospitality, and select commissions. Charleston and Aspen, since 2009.</p>
+        <div class="footer-social"><a href="#">Instagram</a><a href="#">LinkedIn</a></div>
+      </div>
+      <div class="footer-col">
+        <h4>Offices</h4>
+        <div class="footer-office">
+          <div class="office-name">Charleston · Flagship Studio</div>
+          <span class="office-detail">78 Tradd Street</span>
+          <span class="office-detail">Charleston, SC 29401</span>
+          <span class="office-detail">+1 (843) 577 0490</span>
+          <span class="office-detail">studio@hollowayvale.com</span>
+        </div>
+        <div class="footer-office">
+          <div class="office-name">Aspen Studio</div>
+          <span class="office-detail">414 East Hyman Avenue</span>
+          <span class="office-detail">Aspen, CO 81611</span>
+          <span class="office-detail">+1 (970) 925 7720</span>
+          <span class="office-detail">aspen@hollowayvale.com</span>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Recognition</h4>
+        <ul class="footer-list">
+          <li>AIA Honor Award · 2022</li>
+          <li>Architectural Digest AD100 · 2023</li>
+          <li>Veranda Top Architects · 2024</li>
+          <li>Southern Living Inspired Communities · 2021</li>
+          <li>Phaidon, <em>The American House</em> · 2024</li>
+          <li>House &amp; Garden Top 100 · 2023</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <div>© Holloway &amp; Vale Architecture, PLLC · Charleston · Aspen</div>
+      <div><a href="#" style="margin-right:1.5rem;">Privacy</a><a href="#">Press Inquiries</a></div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/estimator.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>
